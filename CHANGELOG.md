@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.5.1 (2026-12-20)
+
+## What's Changed
+* chore(deps): bump github.com/cloudflare/cloudflare-go from 0.116.0 to 0.119.0 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/77
+* chore(deps): bump sigs.k8s.io/controller-tools from 0.22.0 to 0.23.0 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/76
+* chore(deps): bump github.com/gardener/gardener from 1.153.1 to 1.154.0 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/75
+* chore(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.3 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/89
+* chore(deps): bump github.com/labstack/echo/v4 from 4.16.1 to 4.16.3 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/90
+* chore(deps): bump go.opentelemetry.io/otel/sdk from 1.46.0 to 1.47.0 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/86
+* chore(deps): bump github.com/klauspost/compress from 1.20.1 to 1.20.2 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/87
+* chore(deps): bump github.com/go-jose/go-jose/v4 from 4.1.5 to 4.1.6 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/81
+* chore(deps): bump k8s.io/code-generator from 0.37.1 to 0.37.2 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/83
+* chore(deps): bump github.com/gardener/gardener/hack/tools from 1.153.1 to 1.154.1 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/84
+* chore(deps): bump github.com/gardener/gardener/pkg/apis from 1.153.2 to 1.156.0 by @dependabot[bot] in https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/pull/85
+
+
+**Full Changelog**: https://github.com/schrodit/gardener-extension-provider-dns-cloudflare/compare/v0.5.0...v0.5.1
+
 ## 0.5.0 (2026-10-25)
 
 <!-- direct-release-commits-start -->
